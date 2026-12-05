@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход в аккаунт — Portal</title>
+  </head>
+  <body>
+    <header class="header">
+      <span class="brand">Portal<span class="brand-dot">.</span></span
+      ><span class="header-note">Личный кабинет</span>
+    </header>
+    <main class="main">
+      <section class="card" aria-labelledby="title">
+        <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+        <h1 id="title">Вход в аккаунт</h1>
+        <p class="subtitle">Введите данные, чтобы продолжить.</p>
+        <div class="social-buttons" aria-label="Другие способы входа">
+          <button type="button" class="social" data-provider="Google">Войти через Google</button>
+          <button type="button" class="social" data-provider="VK">Войти через VK</button>
+        </div>
+        <div class="separator"><span>или через почту</span></div>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Электронная почта</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="name@example.com"
+              autocomplete="username"
+              required
+              aria-describedby="email-error"
+            />
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="password">Пароль</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Не менее 8 символов"
+              autocomplete="current-password"
+              required
+              minlength="8"
+              aria-describedby="password-error"
+            />
+            <p class="error" id="password-error"></p>
+          </div>
+          <label class="remember"
+            ><input id="remember" type="checkbox" name="remember" /> Сохранять сессию</label
+          >
+          <button class="primary" type="submit">Войти</button>
+        </form>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <section id="saved-session" class="session" aria-label="Данные последнего входа" hidden>
+          <p class="session-title">Последний вход</p>
+          <p>Почта: <span id="saved-email"></span></p>
+          <p>Пароль: •••••••• (скрыт)</p>
+          <p id="session-mode"></p>
+          <button id="forget" type="button" class="secondary">Завершить сессию</button>
+        </section>
+        <aside class="demo" aria-label="Тестовые данные">
+          <strong>Демо-аккаунт</strong><span>demo@example.com / Demo1234</span>
+        </aside>
+      </section>
+    </main>
+    <footer class="footer">Portal · Учебный проект по веб-разработке</footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

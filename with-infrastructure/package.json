@@ -1,0 +1,32 @@
+{
+  "name": "portal-infrastructure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.16.0",
+    "npm": "10.9.2"
+  },
+  "scripts": {
+    "serve": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "typescript-eslint": "^8.46.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.2.0",
+    "vitest": "^3.2.4",
+    "prettier": "^3.6.2",
+    "@types/node": "^22.15.0",
+    "jsdom": "^26.1.0"
+  }
+}
